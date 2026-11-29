@@ -34,11 +34,11 @@
 
 ## ABOUT ME
 
-I'm a software developer from **Quito, Ecuador**, passionate about technology, problem-solving, and building solutions that make a difference.
+I'm a software developer from Quito, Ecuador, passionate about building scalable technological solutions, optimizing processes, and understanding the architecture behind well-engineered software products.
 
-I enjoy learning new technologies, taking on technical challenges, and continuously improving my skills. I'm particularly interested in the evolution of software development and how **Artificial Intelligence** can enhance the way we design, build, and innovate.
+I'm particularly interested in AI-assisted software development, not simply using AI as a chatbot to generate code, but understanding how to integrate it effectively into the software engineering process. I explore the use of AI agents, skills, and structured contexts to turn artificial intelligence into a real development copilot, working alongside developers to improve workflows, automation, and system architecture.
 
-I believe that great developers never stop learning, experimenting, and creating.
+I believe in continuous learning, technical excellence, and using emerging technologies to build better software.
 
 ---
 
